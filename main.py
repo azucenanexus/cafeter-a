@@ -83,6 +83,6 @@ p1.agregarExtra("Jarabe de vainilla")
 ped1.agregarProducto(p1)
 ped1.agregarProducto(po1)
 
-print("Total del pedido:", ped1.calcularPrecioFinal)
+print("Total del pedido:", ped1.calcularPrecioFinal())
 
 ped1.cambiarEstado("Listo")

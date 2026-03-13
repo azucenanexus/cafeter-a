@@ -1,3 +1,6 @@
+##2. Gestión de Pedidos en una Cafetería
+
+## 1. Módulo de Personas (Herencia) 
 class Persona():
     def __init__(self, nombre, email):
         self.nombre = nombre
@@ -43,6 +46,8 @@ class Empleado(Persona):
         pedido.estado = estado
         print(f"El pedido ahora está: {estado}")
 
+
+## 2. Módulo de Productos 
 class ProductoBase():
     def __init__(self, idproducto, nombre, precioBase):
         self.idproducto = idproducto
@@ -70,6 +75,11 @@ class Postre(ProductoBase):
         self.esVegano = esVegano
         self.sinGluten = sinGluten
 
+    def calcularPrecioFinal(self):
+        return self.precioBase
+
+
+## 3. Logística y Ventas
 class Pedido:
     def __init__(self, idproducto):
         self.idproducto = idproducto
